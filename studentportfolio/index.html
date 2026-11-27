@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdelhamid Oughanem - Student Portfolio</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Abdelhamid Oughanem</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="text-center text-white d-flex align-items-center">
+        <div class="container">
+            <h1>Welcome to My Portfolio</h1>
+
+            <p>
+                Hi, I am Abdelhamid Oughanem, an Application Development
+                and Delivery student at RRC Polytech.
+            </p>
+
+            <p>
+                This project demonstrates a microservices banking application
+                deployed using Kubernetes and NGINX, with a fully automated
+                CI/CD pipeline using GitHub Actions and Argo CD.
+            </p>
+
+            <a href="#about" class="btn btn-primary">Learn More</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About Me</h2>
+
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <img src="assets/profile.webp"
+                         alt="Abdelhamid Oughanem"
+                         class="rounded-circle mb-3"
+                         width="200">
+                </div>
+
+                <div class="col-md-8">
+                    <p>
+                        I am an Application Development and Delivery student
+                        at RRC Polytech in Winnipeg, Manitoba.
+                        I have a professional background in engineering
+                        and finance.
+                    </p>
+
+                    <p>
+                        I am passionate about software development,
+                        quality assurance, test automation, DevOps,
+                        and cloud technologies.
+                        I enjoy learning new technologies and building
+                        reliable software solutions.
+                    </p>
+
+                    <p>
+                        I also hold the ISTQB Certified Tester
+                        Foundation Level certification.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Projects</h2>
+
+            <div class="row">
+
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Winnipeg Transit Care</h5>
+
+                            <p class="card-text">
+                                A full-stack web application for managing
+                                transit complaints, bus routes, and
+                                administrative feedback using React,
+                                TypeScript, Express, Prisma, and PostgreSQL.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">CI/CD Automation</h5>
+
+                            <p class="card-text">
+                                An automated CI/CD pipeline using GitHub
+                                Actions, Docker, Kubernetes, GitHub
+                                Container Registry, and Argo CD.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                Pixel River Financial Bank Application
+                            </h5>
+
+                            <p class="card-text">
+                                A microservices banking application that
+                                allows users to register, log in, deposit
+                                and withdraw money, check their balance,
+                                and view monthly transaction history.
+                            </p>
+
+                            <a href="/api/login">Banking App</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Technical Skills</h2>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Software Development</h5>
+                    <p>Python, JavaScript, TypeScript, React, HTML, CSS</p>
+
+                    <h5>Databases</h5>
+                    <p>SQL, PostgreSQL, MongoDB, Prisma</p>
+                </div>
+
+                <div class="col-md-6">
+                    <h5>DevOps and Cloud</h5>
+                    <p>Docker, Docker Compose, Kubernetes, GitHub Actions, Argo CD</p>
+
+                    <h5>Quality Assurance</h5>
+                    <p>Software Testing, API Testing, ISTQB CTFL</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Footer -->
+    <footer id="contact" class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p>Abdelhamid Oughanem | RRC Polytech | Winnipeg, Manitoba</p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/rrcw2025oabdel"
+                   class="text-white"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    rrcw2025oabdel
+                </a>
+            </p>
+
+            <p>&copy; 2026 Abdelhamid Oughanem. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
